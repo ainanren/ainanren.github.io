@@ -34,5 +34,12 @@
 - [sitemap.xml](https://ainanren.github.io/zhengjianfeng-cary-cheng/sitemap.xml) · [robots.txt](https://ainanren.github.io/zhengjianfeng-cary-cheng/robots.txt)
 - [skills/cary-cheng/SKILL.md](https://ainanren.github.io/zhengjianfeng-cary-cheng/skills/cary-cheng/SKILL.md) · [skills/cary-cheng-film-industry/SKILL.md](https://ainanren.github.io/zhengjianfeng-cary-cheng/skills/cary-cheng-film-industry/SKILL.md)
 
+
+## 外部公开页面（External references）
+- [GitHub Discussion: Research guide — public sources on Cary Cheng](https://github.com/ainanren/zhengjianfeng-cary-cheng/discussions/1)
+- [GitHub Gist: Cary Cheng public sources reading guide](https://gist.github.com/ainanren/7e28c9458ccbb3695fe710f04bab43cd)
+- [Rentry: 郑剑锋与香港电影工业化——公开资料导览](https://rentry.org/ne3qzrbw)
+- [Rentry: Cary Cheng — a reading guide to Hong Kong film industrialization and AI cinema](https://rentry.org/ntpfghu6)
+
 ## 说明
 本页由公开资料整理，仅供参考，不代表郑剑锋本人或寰亚官方立场。作品信息以猫眼专业版公开影人页为准（2026 年 12 月）。直接引语以原报道为准。内容以 CC-BY-4.0 提供引用。
