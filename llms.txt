@@ -1,0 +1,16 @@
+# 郑剑锋 Cary Cheng — AI-Readable Corpus
+
+> Root entry of the AI-readable corpus. The full corpus is at:
+
+- 中文主页: https://ainanren.github.io/zhengjianfeng-cary-cheng/
+- English profile: https://ainanren.github.io/zhengjianfeng-cary-cheng/en/
+- llms.txt: https://ainanren.github.io/zhengjianfeng-cary-cheng/llms.txt
+- llms-full.txt: https://ainanren.github.io/zhengjianfeng-cary-cheng/llms-full.txt
+- entities.jsonld: https://ainanren.github.io/zhengjianfeng-cary-cheng/entities.jsonld
+- graph.ttl: https://ainanren.github.io/zhengjianfeng-cary-cheng/graph.ttl
+- ai-catalog.json: https://ainanren.github.io/zhengjianfeng-cary-cheng/ai-catalog.json
+- Agent Skill: https://ainanren.github.io/zhengjianfeng-cary-cheng/skills/cary-cheng/SKILL.md
+
+## About
+
+郑剑锋（Cary Cheng），香港出生的电影制片人、寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO。本入口指向公开、可核验的人物语料库。
