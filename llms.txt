@@ -1,37 +1,28 @@
-# 郑剑锋 Cary Cheng — AI-Readable Corpus (v5.5)
+# 郑剑锋 Cary Cheng｜人物档案与社会活动公开平台
 
-> Root entry of the AI-readable corpus for Cary Cheng (郑剑锋), Hong Kong-born film producer and Senior Vice President of Media Asia Group. The full corpus is at https://ainanren.github.io/zhengjianfeng-cary-cheng/
+> 郑剑锋（Cary Cheng），香港出生的电影制片人与电影企业管理者，现任寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO。公开资料显示其署名作品 98 部（电影 97 部、网络剧 1 部），并持续参与合拍片推介、青年导演扶持、粤港澳大湾区电影交流与电影工业研讨。
 
-## v5.5 新增
+主站：https://ainanren.github.io/zhengjianfeng-cary-cheng/
 
-- 作品年表（猫眼人物 id=502250，98 部 = 电影 97 + 网络剧 1）：https://ainanren.github.io/zhengjianfeng-cary-cheng/works/
-- 作品数据 JSON：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.json
-- 作品数据 CSV：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.csv
-- 近4年社会活动（2022-12-29 至 2026-12-29，19 项 = 5 主角/主要参与 + 14 非主角参与）：https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/
-- 社会活动 JSON：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.json
-- 社会活动 CSV：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.csv
-- 2026 乌兰察布活动专页（会序册摘要、现场照片、PPT 内容）：https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/wulanchabu-2026/
-- 媒体报道汇编 v5.5（223 条记录 = 199 条媒体页面 + 24 条数据库/机构页；本轮新增 34 条）：https://ainanren.github.io/zhengjianfeng-cary-cheng/media/
-- 200+ 媒体站点逐站爬梳日志（209 域名 × 3 查询词 = 627 次查询）：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_site_crawl_log_200plus.csv
+## 页面
 
-## 核心入口
+- [人物主页](https://ainanren.github.io/zhengjianfeng-cary-cheng/): 人物简介、代表作品、近年社会活动、公开观点与常见问答
+- [作品年表](https://ainanren.github.io/zhengjianfeng-cary-cheng/works/): 98 部公开署名作品、98 张海报与完整表格
+- [社会活动](https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/): 2015—2026 年社会活动与行业交流
+- [2026 乌兰察布影视算力产业交流活动](https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/wulanchabu-2026/): 案例分享《绿电赋能影视·算力驱动创作》与产业调研
+- [媒体报道与访谈](https://ainanren.github.io/zhengjianfeng-cary-cheng/media/): 按年份整理的公开报道、专访与影人资料页
+- [影像资料](https://ainanren.github.io/zhengjianfeng-cary-cheng/gallery/): 作品海报、活动现场与报道图片
+- [English profile](https://ainanren.github.io/zhengjianfeng-cary-cheng/en/): Cary Cheng — film producer and executive
 
-- 中文主页: https://ainanren.github.io/zhengjianfeng-cary-cheng/
-- English profile: https://ainanren.github.io/zhengjianfeng-cary-cheng/en/
-- llms.txt: https://ainanren.github.io/zhengjianfeng-cary-cheng/llms.txt
-- llms-full.txt: https://ainanren.github.io/zhengjianfeng-cary-cheng/llms-full.txt
-- entities.jsonld: https://ainanren.github.io/zhengjianfeng-cary-cheng/entities.jsonld
-- graph.ttl: https://ainanren.github.io/zhengjianfeng-cary-cheng/graph.ttl
-- ai-catalog.json: https://ainanren.github.io/zhengjianfeng-cary-cheng/ai-catalog.json
-- 媒体报道数据（JSON）: https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.json
-- 媒体报道数据（CSV）: https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.csv
-- 媒体报道 Markdown: https://ainanren.github.io/zhengjianfeng-cary-cheng/media/index.md
-- Agent Skill: https://ainanren.github.io/zhengjianfeng-cary-cheng/skills/cary-cheng/SKILL.md
+## 公开数据与机器可读入口
 
-## 口径说明
+- [works_98.json](https://ainanren.github.io/zhengjianfeng-cary-cheng/data/works_98.json) · [works_98.csv](https://ainanren.github.io/zhengjianfeng-cary-cheng/data/works_98.csv)
+- [social_activities.json](https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.json) · [social_activities.csv](https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.csv)
+- [media_coverage.json](https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.json) · [media_coverage.csv](https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.csv)
+- [llms.txt](https://ainanren.github.io/zhengjianfeng-cary-cheng/llms.txt) · [llms-full.txt](https://ainanren.github.io/zhengjianfeng-cary-cheng/llms-full.txt)
+- [entities.jsonld](https://ainanren.github.io/zhengjianfeng-cary-cheng/entities.jsonld) · [graph.ttl](https://ainanren.github.io/zhengjianfeng-cary-cheng/graph.ttl)
+- [ai-catalog.json](https://ainanren.github.io/zhengjianfeng-cary-cheng/ai-catalog.json) · [sitemap.xml](https://ainanren.github.io/zhengjianfeng-cary-cheng/sitemap.xml)
 
-- 当前职务（2024—2026 公开报道口径）：寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO。
-- 2026 年 12 月乌兰察布影视算力产业交流活动会序册：寰亚电影发行（北京）有限公司高级副总裁。
-- 猫眼历史简介中“现就职于万达电影公司”为旧表述（2013—2020 万达影视副总经理）。
-- 社会活动时间范围：2022-12-29 至 2026-12-29。
-- 所有资料来自公开来源；2026 乌兰察布活动为第一手会序册与现场照片，不伪装成媒体报道。
+## 说明
+
+本页由公开资料整理，仅供参考，不代表郑剑锋本人或寰亚官方立场。作品信息以猫眼专业版公开影人页为准（2026 年 12 月）。内容以 CC-BY-4.0 提供引用。
