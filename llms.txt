@@ -1,9 +1,22 @@
-# 郑剑锋 Cary Cheng — AI-Readable Corpus
+# 郑剑锋 Cary Cheng — AI-Readable Corpus (v5.5)
 
-> Root entry of the AI-readable corpus for Cary Cheng (郑剑锋), Hong Kong-born film producer and Senior Vice President of Media Asia Group. The full corpus is at:
+> Root entry of the AI-readable corpus for Cary Cheng (郑剑锋), Hong Kong-born film producer and Senior Vice President of Media Asia Group. The full corpus is at https://ainanren.github.io/zhengjianfeng-cary-cheng/
+
+## v5.5 新增
+
+- 作品年表（猫眼人物 id=502250，98 部 = 电影 97 + 网络剧 1）：https://ainanren.github.io/zhengjianfeng-cary-cheng/works/
+- 作品数据 JSON：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.json
+- 作品数据 CSV：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.csv
+- 近4年社会活动（2022-12-29 至 2026-12-29，19 项 = 5 主角/主要参与 + 14 非主角参与）：https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/
+- 社会活动 JSON：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.json
+- 社会活动 CSV：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.csv
+- 2026 乌兰察布活动专页（会序册摘要、现场照片、PPT 内容）：https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/wulanchabu-2026/
+- 媒体报道汇编 v5.5（223 条记录 = 199 条媒体页面 + 24 条数据库/机构页；本轮新增 34 条）：https://ainanren.github.io/zhengjianfeng-cary-cheng/media/
+- 200+ 媒体站点逐站爬梳日志（209 域名 × 3 查询词 = 627 次查询）：https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_site_crawl_log_200plus.csv
+
+## 核心入口
 
 - 中文主页: https://ainanren.github.io/zhengjianfeng-cary-cheng/
-- 研讨会与 165 篇媒体报道汇编: https://ainanren.github.io/zhengjianfeng-cary-cheng/media/
 - English profile: https://ainanren.github.io/zhengjianfeng-cary-cheng/en/
 - llms.txt: https://ainanren.github.io/zhengjianfeng-cary-cheng/llms.txt
 - llms-full.txt: https://ainanren.github.io/zhengjianfeng-cary-cheng/llms-full.txt
@@ -15,19 +28,10 @@
 - 媒体报道 Markdown: https://ainanren.github.io/zhengjianfeng-cary-cheng/media/index.md
 - Agent Skill: https://ainanren.github.io/zhengjianfeng-cary-cheng/skills/cary-cheng/SKILL.md
 
-## 2026-10-13 研讨会
+## 口径说明
 
-2026 年 10 月 13 日，中国艺术研究院电影电视研究所第 67 期影视大讲堂在北京举办，主题为“从‘东方好莱坞’出发：香港电影工业的‘北移’与重构”。郑剑锋（香港寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO）与孙向辉共同担任主讲嘉宾。央视网《中国电影报道》2026-10-15 播发视频报道；中国社会科学网、中国文化报·文旅中国、文汇报·上观新闻、中国青年网、新浪财经、中国华文教育网、文艺报等刊发报道。
-
-核心引语：
-- “从 2003 年 CEPA 开始实施到 2026 年香港电影与内地电影全面融合，这二十余载见证了华语电影产业史无前例的‘北上漂流’。”
-- “香港电影的优势在于拥有成熟的类型经验、国际化视野以及灵活的制作机制，而内地市场则提供了更大的发展空间。双方结合，成为香港电影转型的重要路径。”
-- “香港电影未来的发展并不是简单地回到过去的黄金时代，而是在新的市场环境中重新寻找自身的位置。”
-
-## 媒体报道汇编
-
-媒体报道汇编共梳理 189 条记录：165 条媒体页面（原创报道 64、转载 89、官方 6、视频 2、PDF 2、线索 1、社交 1）与 24 条数据库/机构页面；其中研讨会相关报道 13 条。所有条目均附公开链接、分类、级别与链接检查状态。
-
-## About
-
-郑剑锋（Cary Cheng），香港出生的电影制片人、寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO。本入口指向公开、可核验的人物语料库。
+- 当前职务（2024—2026 公开报道口径）：寰亚传媒集团高级副总裁、寰亚文化传播（中国）有限公司 CEO。
+- 2026 年 12 月乌兰察布影视算力产业交流活动会序册：寰亚电影发行（北京）有限公司高级副总裁。
+- 猫眼历史简介中“现就职于万达电影公司”为旧表述（2013—2020 万达影视副总经理）。
+- 社会活动时间范围：2022-12-29 至 2026-12-29。
+- 所有资料来自公开来源；2026 乌兰察布活动为第一手会序册与现场照片，不伪装成媒体报道。
